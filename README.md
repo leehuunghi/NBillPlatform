@@ -38,3 +38,27 @@ Khai báo 10 thành viên (xem mẫu ở `src/data.sample.json`):
 ## Text giao diện
 
 Toàn bộ chữ nằm ở `src/locales/vi.json` (dùng `{tên}` cho chỗ app tự điền).
+
+## Nhiều nhóm bạn, mỗi nhóm 1 bản deploy
+
+Cùng một code, mỗi nhóm là 1 project Vercel riêng trỏ vào repo này. Dữ liệu của
+nhóm nằm ở nhánh riêng `data/<tên-nhóm>` (chỉ có `src/data.json`), nên commit
+dữ liệu không lẫn vào nhánh code.
+
+1. Soạn `data.json` cho nhóm (theo `src/data.sample.json`, `expenses`/`payments` rỗng).
+2. `scripts/create-data-branch.sh <tên-nhóm> path/to/data.json` rồi `git push origin data/<tên-nhóm>`.
+3. Tạo project Vercel mới từ repo này, nhánh production là nhánh code, với biến môi trường:
+
+| Biến | Ví dụ | Ghi chú |
+| --- | --- | --- |
+| `GROUP_SLUG` | `hoi-da-lat` | Server đọc/ghi nhánh `data/hoi-da-lat` (hoặc đặt thẳng `GITHUB_REPO_BRANCH`) |
+| `VITE_GROUP_NAME` | `Hội Đà Lạt` | Tên trên header và ảnh tổng kết |
+| `VITE_APP_TITLE` | `Hội Đà Lạt - Chia tiền` | Tùy chọn, mặc định `<tên nhóm> - Chia tiền nhóm` |
+| `VITE_GROUP_MARK` | `ĐL` | Tùy chọn, chữ trên logo |
+| `GITHUB_TOKEN`, `GITHUB_REPO_OWNER`, `GITHUB_REPO_NAME` | | Như bản cũ |
+| `VIETQR_CLIENT_ID`, `VIETQR_API_KEY` | | Dùng lại key VietQR hiện có |
+
+Biến `VITE_*` được nhúng lúc build: đổi xong phải redeploy.
+
+Nút **Tổng kết** (✨ trên header) vẽ ảnh recap 1080x1350 từ dữ liệu của chính nhóm
+đó, có nút chia sẻ/tải PNG.

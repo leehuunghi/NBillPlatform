@@ -109,3 +109,41 @@ test('số dư: người nợ âm, thanh toán bù lại, tổng luôn bằng 0'
   assert.equal(balances().get(1), 100);
   assert.equal(sum(data), 0);
 });
+
+test('buildGroupSummary: tổng, người ứng nhiều nhất, khoản to nhất, còn nợ', async () => {
+  const { buildGroupSummary } = await import('../src/lib/summary.js');
+  const data = {
+    members: [
+      { id: 1, name: 'Nghị', isTreasurer: true },
+      { id: 2, name: 'Linh' },
+      { id: 3, name: 'Minh' },
+    ],
+    expenses: [
+      { id: 'a', amount: 300, payerId: 1, category: 'food', note: 'Lẩu', date: '2026-12-01',
+        splits: [{ memberId: 1, amount: 100 }, { memberId: 2, amount: 100 }, { memberId: 3, amount: 100 }] },
+      { id: 'b', amount: 900, payerId: 2, category: 'go', note: 'Xe', date: '2026-12-03',
+        splits: [{ memberId: 1, amount: 300 }, { memberId: 2, amount: 300 }, { memberId: 3, amount: 300 }] },
+    ],
+    payments: [],
+    treasurerId: 1,
+  };
+  const s = buildGroupSummary(data);
+  assert.equal(s.totalSpent, 1200);
+  assert.equal(s.expenseCount, 2);
+  assert.equal(s.headcount, 3);
+  assert.equal(s.perHead, 400);
+  assert.equal(s.firstDate, '2026-12-01');
+  assert.equal(s.lastDate, '2026-12-03');
+  assert.equal(s.topPayer.member.name, 'Linh');
+  assert.equal(s.biggestExpense.note, 'Xe');
+  assert.equal(s.topCategory.key, 'go');
+  assert.equal(s.stillOwing, 1); // Minh nợ 400, Linh dư 500
+});
+
+test('buildGroupSummary: nhóm mới chưa có khoản chi', async () => {
+  const { buildGroupSummary } = await import('../src/lib/summary.js');
+  const s = buildGroupSummary({ members: [{ id: 1, name: 'A' }], expenses: [], payments: [] });
+  assert.equal(s.totalSpent, 0);
+  assert.equal(s.topPayer, null);
+  assert.equal(s.biggestExpense, null);
+});

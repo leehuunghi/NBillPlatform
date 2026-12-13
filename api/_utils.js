@@ -3,10 +3,21 @@ import path from 'node:path';
 
 const githubApiBase = 'https://api.github.com';
 
+// Mỗi nhóm bạn lưu dữ liệu ở 1 nhánh riêng `data/<tên-nhóm>` (chỉ chứa
+// src/data.json), tách khỏi nhánh code. Bản deploy chọn nhánh bằng
+// GITHUB_REPO_BRANCH, hoặc ngắn gọn hơn bằng GROUP_SLUG (=> data/<GROUP_SLUG>).
+export const resolveDataBranch = (env = process.env) => {
+  const explicit = String(env.GITHUB_REPO_BRANCH || '').trim();
+  if (explicit) return explicit;
+  const slug = String(env.GROUP_SLUG || '').trim();
+  if (slug) return `data/${slug}`;
+  return 'main';
+};
+
 const githubConfig = () => ({
   owner: process.env.GITHUB_REPO_OWNER || 'leehuunghi',
-  repo: process.env.GITHUB_REPO_NAME || 'SplitBill',
-  branch: process.env.GITHUB_REPO_BRANCH || 'main',
+  repo: process.env.GITHUB_REPO_NAME || 'NBillPlatform',
+  branch: resolveDataBranch(),
 });
 
 export const isVercelRuntime = () => Boolean(process.env.VERCEL);

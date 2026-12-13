@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { LayoutGroup, motion } from 'framer-motion';
-import { Plus, Repeat } from 'lucide-react';
+import { Plus, Repeat, Sparkles } from 'lucide-react';
 import Avatar from '../components/Avatar.jsx';
 import AppShell from '../components/AppShell.jsx';
 import BalanceList from '../components/BalanceList.jsx';
@@ -12,6 +12,7 @@ import Hero from '../components/Hero.jsx';
 import ProfilePicker from '../components/ProfilePicker.jsx';
 import QrPay from '../components/QrPay.jsx';
 import Sheet from '../components/Sheet.jsx';
+import SummaryCard from '../components/SummaryCard.jsx';
 import Toast from '../components/Toast.jsx';
 import { useAppData } from '../hooks/useAppData.js';
 import { useProfile } from '../hooks/useProfile.js';
@@ -19,6 +20,7 @@ import { useToast } from '../hooks/useToast.js';
 import { formatShortDate, formatVND } from '../lib/format.js';
 import { involvesMember, newestFirst } from '../lib/data.js';
 import { t } from '../lib/i18n.js';
+import { groupMark, groupName } from '../lib/groupConfig.js';
 
 const EPS = 0.5;
 
@@ -148,9 +150,9 @@ export default function MemberApp() {
         >
           <div className="hidden items-center gap-3 md:flex">
             <div className="flex h-12 w-12 -rotate-6 items-center justify-center rounded-2xl bg-brand font-display text-[28px] font-extrabold text-white shadow-[0_5px_0_rgba(30,27,58,.2)]">
-              {t('common.brandMark')}
+              {groupMark}
             </div>
-            <span className="font-display text-[30px] font-extrabold tracking-tight">{t('common.brand')}</span>
+            <span className="font-display text-[30px] font-extrabold tracking-tight">{groupName}</span>
           </div>
 
           <div className="flex min-w-0 flex-1 items-center gap-3 md:hidden">
@@ -162,6 +164,15 @@ export default function MemberApp() {
           </div>
 
           <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => setSheet({ type: 'summary' })}
+              aria-label={t('summary.openAria')}
+              className="flex h-[50px] items-center gap-1.5 rounded-full bg-sun px-4 text-[15px] font-extrabold shadow-chunk hover:scale-105"
+            >
+              <Sparkles size={18} strokeWidth={2.6} />
+              <span className="hidden sm:inline">{t('summary.open')}</span>
+            </button>
             <button
               type="button"
               onClick={() => setSheet({ type: 'add' })}
@@ -325,7 +336,15 @@ export default function MemberApp() {
       <Sheet
         open={sheetOpen}
         onClose={close}
-        label={view?.type === 'add' ? t('add.title') : view?.type === 'qr' ? t('qr.dialogAria') : t('detail.dialogAria')}
+        label={
+          view?.type === 'add'
+            ? t('add.title')
+            : view?.type === 'qr'
+              ? t('qr.dialogAria')
+              : view?.type === 'summary'
+                ? t('summary.title')
+                : t('detail.dialogAria')
+        }
         size={view?.type === 'add' || view?.type === 'edit' ? 'lg' : 'md'}
       >
         {view?.type === 'detail' && viewExpense && (
@@ -356,6 +375,7 @@ export default function MemberApp() {
         {view?.type === 'qr' && treasurer && (
           <QrPay me={me} treasurer={treasurer} data={data} amount={-myBalance} act={act} onClose={close} />
         )}
+        {view?.type === 'summary' && <SummaryCard data={data} treasurerId={treasurer?.id ?? null} onClose={close} />}
         {view?.type === 'debtors' && (
           <DebtorsSheet rows={debtorRows} meId={me.id} total={owedToAdmin} onClose={close} />
         )}
