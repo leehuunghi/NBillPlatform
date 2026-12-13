@@ -1,0 +1,1333 @@
+{
+  "members": [
+    {
+      "id": 5,
+      "name": "Thảo",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/159/7f65fbdaa6e1190a0c798724ca484886.jpg?key=8DsKD8VYsDgezKSNLUWlyg&time=1797144112"
+    },
+    {
+      "id": 1,
+      "name": "Tiên",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/137/202fb3c926a732242936a894c6260225.jpg?key=IPMlRp9aSk-UU7ANtpFsXw&time=1797144112"
+    },
+    {
+      "id": 3,
+      "name": "Kim Chi",
+      "avatar": "https://s120-26-ava-talk.zadn.vn/87/c500e929b1bd404292e9b034e66cb665.jpg?key=iD11TQQ1im8xyqQ6cejgaQ&time=1797144113"
+    },
+    {
+      "id": 4,
+      "name": "Trịnh Tú",
+      "avatar": "https://s120-26-ava-talk.zadn.vn/26/e8fbded3a5a3d5f3eb3bc4f18ee95e5b.jpg?key=zMBHYoP-Q-Jc75eu2GLm1g&time=1797144113"
+    },
+    {
+      "id": 6,
+      "name": "Hải An",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/85/047800c5199a870b5c8917f13ffa245f.jpg?key=FSwNPA8M8WEq1PE1AM2EVw&time=1797144112"
+    },
+    {
+      "id": 7,
+      "name": "Lê Hữu Nghị",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/62/63a6427c2a27134f8f9bf9cc98d29de4.jpg?key=W6lGS8ib7ibCEPfNDNkOlQ&time=1797144115",
+      "isTreasurer": true
+    },
+    {
+      "id": 8,
+      "name": "Minh Nhân",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/5/c7614088a79a1c528f5f770555af0b90.jpg?key=rbwYxLuTM10DFjX6h2xd8Q&time=1797144112"
+    },
+    {
+      "id": 9,
+      "name": "Trà",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/46/94d4831867dd89066c4e036ee057f390.jpg?key=lFQNO4ACMj6cVvzgk-KKQA&time=1797144112"
+    },
+    {
+      "id": 10,
+      "name": "Trâm Anh",
+      "avatar": "https://s160-26-ava-talk.zadn.vn/86/7d898a74f69abd41aab9f478b3a074d7.jpg?key=9uhXRkkSHlAreSOJYLlvCA&time=1797144112"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1794802515416,
+      "amount": 64000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 16000
+        },
+        {
+          "memberId": 4,
+          "amount": 16000
+        },
+        {
+          "memberId": 8,
+          "amount": 16000
+        },
+        {
+          "memberId": 9,
+          "amount": 16000
+        }
+      ],
+      "note": "Grab về Q8",
+      "category": "go",
+      "date": "2026-11-16",
+      "createdBy": 8,
+      "createdAt": "2026-11-16T04:15:15.416Z"
+    },
+    {
+      "id": 1794802482084,
+      "amount": 40000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 6667
+        },
+        {
+          "memberId": 3,
+          "amount": 6667
+        },
+        {
+          "memberId": 4,
+          "amount": 6667
+        },
+        {
+          "memberId": 6,
+          "amount": 6667
+        },
+        {
+          "memberId": 8,
+          "amount": 6667
+        },
+        {
+          "memberId": 9,
+          "amount": 6665
+        }
+      ],
+      "note": "Grab ra bến xe",
+      "category": "go",
+      "date": "2026-11-16",
+      "createdBy": 8,
+      "createdAt": "2026-11-16T04:14:42.084Z"
+    },
+    {
+      "id": 1794754483703,
+      "amount": 50000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 4,
+          "amount": 25000
+        },
+        {
+          "memberId": 9,
+          "amount": 25000
+        }
+      ],
+      "note": "Kem bơ",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 1,
+      "createdAt": "2026-11-15T14:54:43.703Z"
+    },
+    {
+      "id": 1794749429319,
+      "amount": 54000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 9000
+        },
+        {
+          "memberId": 3,
+          "amount": 9000
+        },
+        {
+          "memberId": 4,
+          "amount": 9000
+        },
+        {
+          "memberId": 6,
+          "amount": 9000
+        },
+        {
+          "memberId": 8,
+          "amount": 9000
+        },
+        {
+          "memberId": 9,
+          "amount": 9000
+        }
+      ],
+      "note": "Grab ra Quang truong 6 ng",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T13:30:29.319Z"
+    },
+    {
+      "id": 1794748727610,
+      "amount": 1040000,
+      "payerId": 7,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 115556
+        },
+        {
+          "memberId": 1,
+          "amount": 115556
+        },
+        {
+          "memberId": 3,
+          "amount": 115556
+        },
+        {
+          "memberId": 4,
+          "amount": 115556
+        },
+        {
+          "memberId": 6,
+          "amount": 115556
+        },
+        {
+          "memberId": 7,
+          "amount": 115556
+        },
+        {
+          "memberId": 8,
+          "amount": 115556
+        },
+        {
+          "memberId": 9,
+          "amount": 115556
+        },
+        {
+          "memberId": 10,
+          "amount": 115552
+        }
+      ],
+      "note": "Gà cơm lam",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 7,
+      "createdAt": "2026-11-15T13:18:47.610Z"
+    },
+    {
+      "id": 1794748645430,
+      "amount": 40000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 3,
+          "amount": 20000
+        },
+        {
+          "memberId": 6,
+          "amount": 20000
+        }
+      ],
+      "note": "Xăng",
+      "category": "go",
+      "date": "2026-11-15",
+      "createdBy": 1,
+      "createdAt": "2026-11-15T13:17:25.430Z"
+    },
+    {
+      "id": 1794747362817,
+      "amount": 1212000,
+      "payerId": 7,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 173143
+        },
+        {
+          "memberId": 1,
+          "amount": 173143
+        },
+        {
+          "memberId": 4,
+          "amount": 173143
+        },
+        {
+          "memberId": 6,
+          "amount": 173143
+        },
+        {
+          "memberId": 7,
+          "amount": 173143
+        },
+        {
+          "memberId": 8,
+          "amount": 173143
+        },
+        {
+          "memberId": 9,
+          "amount": 173142
+        }
+      ],
+      "note": "Pizza",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 7,
+      "createdAt": "2026-11-15T12:56:02.817Z"
+    },
+    {
+      "id": 1794745039184,
+      "amount": 100000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 7,
+          "amount": 100000
+        }
+      ],
+      "note": "Dâu",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T12:17:19.184Z"
+    },
+    {
+      "id": 1794744928387,
+      "amount": 40000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 3,
+          "amount": 10000
+        },
+        {
+          "memberId": 4,
+          "amount": 10000
+        },
+        {
+          "memberId": 6,
+          "amount": 10000
+        },
+        {
+          "memberId": 9,
+          "amount": 10000
+        }
+      ],
+      "note": "Xăng",
+      "category": "go",
+      "date": "2026-11-15",
+      "createdBy": 1,
+      "createdAt": "2026-11-15T12:15:28.387Z"
+    },
+    {
+      "id": 1794744908598,
+      "amount": 518000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 86333
+        },
+        {
+          "memberId": 3,
+          "amount": 86333
+        },
+        {
+          "memberId": 4,
+          "amount": 86333
+        },
+        {
+          "memberId": 6,
+          "amount": 86333
+        },
+        {
+          "memberId": 8,
+          "amount": 86333
+        },
+        {
+          "memberId": 9,
+          "amount": 86335
+        }
+      ],
+      "note": "Ốc 33",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 1,
+      "createdAt": "2026-11-15T12:15:08.598Z"
+    },
+    {
+      "id": 1794744887659,
+      "amount": 75000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 25000
+        },
+        {
+          "memberId": 6,
+          "amount": 25000
+        },
+        {
+          "memberId": 8,
+          "amount": 25000
+        }
+      ],
+      "note": "Bánh mì Liên Hoa",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T12:14:47.659Z"
+    },
+    {
+      "id": 1794744850873,
+      "amount": 150000,
+      "payerId": 9,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 45000
+        },
+        {
+          "memberId": 4,
+          "amount": 50000
+        },
+        {
+          "memberId": 9,
+          "amount": 55000
+        }
+      ],
+      "note": "Cà phê 3/4",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 9,
+      "createdAt": "2026-11-15T12:14:10.873Z"
+    },
+    {
+      "id": 1794743054563,
+      "amount": 22000,
+      "payerId": 6,
+      "splits": [
+        {
+          "memberId": 7,
+          "amount": 22000
+        }
+      ],
+      "note": "Cf cho Nghị",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 6,
+      "createdAt": "2026-11-15T11:44:14.563Z"
+    },
+    {
+      "id": 1794741512756,
+      "amount": 1114000,
+      "payerId": 4,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 123778
+        },
+        {
+          "memberId": 1,
+          "amount": 123778
+        },
+        {
+          "memberId": 3,
+          "amount": 123778
+        },
+        {
+          "memberId": 4,
+          "amount": 123778
+        },
+        {
+          "memberId": 6,
+          "amount": 123778
+        },
+        {
+          "memberId": 7,
+          "amount": 123778
+        },
+        {
+          "memberId": 8,
+          "amount": 123778
+        },
+        {
+          "memberId": 9,
+          "amount": 123778
+        },
+        {
+          "memberId": 10,
+          "amount": 123776
+        }
+      ],
+      "note": "Trả home",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 9,
+      "createdAt": "2026-11-15T11:18:32.756Z"
+    },
+    {
+      "id": 1794732732792,
+      "amount": 200000,
+      "payerId": 10,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 25000
+        },
+        {
+          "memberId": 1,
+          "amount": 25000
+        },
+        {
+          "memberId": 3,
+          "amount": 25000
+        },
+        {
+          "memberId": 4,
+          "amount": 25000
+        },
+        {
+          "memberId": 6,
+          "amount": 25000
+        },
+        {
+          "memberId": 7,
+          "amount": 25000
+        },
+        {
+          "memberId": 8,
+          "amount": 25000
+        },
+        {
+          "memberId": 10,
+          "amount": 25000
+        }
+      ],
+      "note": "Bánh cu vâu",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 10,
+      "createdAt": "2026-11-15T08:52:12.792Z"
+    },
+    {
+      "id": 1794718145152,
+      "amount": 75000,
+      "payerId": 10,
+      "splits": [
+        {
+          "memberId": 8,
+          "amount": 25000
+        },
+        {
+          "memberId": 9,
+          "amount": 25000
+        },
+        {
+          "memberId": 10,
+          "amount": 25000
+        }
+      ],
+      "note": "Bánh mì",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 10,
+      "createdAt": "2026-11-15T04:49:05.152Z"
+    },
+    {
+      "id": 1794718104049,
+      "amount": 96000,
+      "payerId": 10,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 10667
+        },
+        {
+          "memberId": 1,
+          "amount": 10667
+        },
+        {
+          "memberId": 3,
+          "amount": 10667
+        },
+        {
+          "memberId": 4,
+          "amount": 10667
+        },
+        {
+          "memberId": 6,
+          "amount": 10667
+        },
+        {
+          "memberId": 7,
+          "amount": 10667
+        },
+        {
+          "memberId": 8,
+          "amount": 10667
+        },
+        {
+          "memberId": 9,
+          "amount": 10667
+        },
+        {
+          "memberId": 10,
+          "amount": 10664
+        }
+      ],
+      "note": "Snack",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 10,
+      "createdAt": "2026-11-15T04:48:24.049Z"
+    },
+    {
+      "id": 1794717116064,
+      "amount": 216000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 54000
+        },
+        {
+          "memberId": 4,
+          "amount": 54000
+        },
+        {
+          "memberId": 8,
+          "amount": 54000
+        },
+        {
+          "memberId": 9,
+          "amount": 54000
+        }
+      ],
+      "note": "Bánh ướt",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 1,
+      "createdAt": "2026-11-15T04:31:56.064Z"
+    },
+    {
+      "id": 1794707309131,
+      "amount": 315000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 35000
+        },
+        {
+          "memberId": 1,
+          "amount": 35000
+        },
+        {
+          "memberId": 3,
+          "amount": 35000
+        },
+        {
+          "memberId": 4,
+          "amount": 35000
+        },
+        {
+          "memberId": 6,
+          "amount": 35000
+        },
+        {
+          "memberId": 7,
+          "amount": 35000
+        },
+        {
+          "memberId": 8,
+          "amount": 35000
+        },
+        {
+          "memberId": 9,
+          "amount": 35000
+        },
+        {
+          "memberId": 10,
+          "amount": 35000
+        }
+      ],
+      "note": "Bắp Khoai + Than nướng",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T01:48:29.131Z"
+    },
+    {
+      "id": 1794707237338,
+      "amount": 135000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 15000
+        },
+        {
+          "memberId": 1,
+          "amount": 15000
+        },
+        {
+          "memberId": 3,
+          "amount": 15000
+        },
+        {
+          "memberId": 4,
+          "amount": 15000
+        },
+        {
+          "memberId": 6,
+          "amount": 15000
+        },
+        {
+          "memberId": 7,
+          "amount": 15000
+        },
+        {
+          "memberId": 8,
+          "amount": 15000
+        },
+        {
+          "memberId": 9,
+          "amount": 15000
+        },
+        {
+          "memberId": 10,
+          "amount": 15000
+        }
+      ],
+      "note": "sữa gạo",
+      "category": "food",
+      "date": "2026-11-15",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T01:47:17.338Z"
+    },
+    {
+      "id": 1794707196243,
+      "amount": 740000,
+      "payerId": 8,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 82222
+        },
+        {
+          "memberId": 1,
+          "amount": 82222
+        },
+        {
+          "memberId": 3,
+          "amount": 82222
+        },
+        {
+          "memberId": 4,
+          "amount": 82222
+        },
+        {
+          "memberId": 6,
+          "amount": 82222
+        },
+        {
+          "memberId": 7,
+          "amount": 82222
+        },
+        {
+          "memberId": 8,
+          "amount": 82222
+        },
+        {
+          "memberId": 9,
+          "amount": 82222
+        },
+        {
+          "memberId": 10,
+          "amount": 82224
+        }
+      ],
+      "note": "Lẩu , chân gà , cơm",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 8,
+      "createdAt": "2026-11-15T01:46:36.243Z"
+    },
+    {
+      "id": 1794658978970,
+      "amount": 985000,
+      "payerId": 4,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 109444
+        },
+        {
+          "memberId": 1,
+          "amount": 109444
+        },
+        {
+          "memberId": 3,
+          "amount": 109444
+        },
+        {
+          "memberId": 4,
+          "amount": 109444
+        },
+        {
+          "memberId": 6,
+          "amount": 109444
+        },
+        {
+          "memberId": 7,
+          "amount": 109444
+        },
+        {
+          "memberId": 8,
+          "amount": 109444
+        },
+        {
+          "memberId": 9,
+          "amount": 109444
+        },
+        {
+          "memberId": 10,
+          "amount": 109448
+        }
+      ],
+      "note": "Mậu Dịch",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 9,
+      "createdAt": "2026-11-14T12:22:58.970Z"
+    },
+    {
+      "id": 1794658521312,
+      "amount": 180000,
+      "payerId": 10,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 20000
+        },
+        {
+          "memberId": 1,
+          "amount": 20000
+        },
+        {
+          "memberId": 3,
+          "amount": 20000
+        },
+        {
+          "memberId": 4,
+          "amount": 20000
+        },
+        {
+          "memberId": 6,
+          "amount": 20000
+        },
+        {
+          "memberId": 7,
+          "amount": 20000
+        },
+        {
+          "memberId": 8,
+          "amount": 20000
+        },
+        {
+          "memberId": 9,
+          "amount": 20000
+        },
+        {
+          "memberId": 10,
+          "amount": 20000
+        }
+      ],
+      "note": "Bánh tráng nướng",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 10,
+      "createdAt": "2026-11-14T12:15:21.312Z"
+    },
+    {
+      "id": 1794648436320,
+      "amount": 490000,
+      "payerId": 4,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 54444
+        },
+        {
+          "memberId": 1,
+          "amount": 54444
+        },
+        {
+          "memberId": 3,
+          "amount": 54444
+        },
+        {
+          "memberId": 4,
+          "amount": 54444
+        },
+        {
+          "memberId": 6,
+          "amount": 54444
+        },
+        {
+          "memberId": 7,
+          "amount": 54444
+        },
+        {
+          "memberId": 8,
+          "amount": 54444
+        },
+        {
+          "memberId": 9,
+          "amount": 54444
+        },
+        {
+          "memberId": 10,
+          "amount": 54448
+        }
+      ],
+      "note": "Bánh xèo",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 9,
+      "createdAt": "2026-11-14T09:27:16.320Z"
+    },
+    {
+      "id": 1794633780326,
+      "amount": 900000,
+      "payerId": 10,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 100000
+        },
+        {
+          "memberId": 1,
+          "amount": 100000
+        },
+        {
+          "memberId": 3,
+          "amount": 100000
+        },
+        {
+          "memberId": 4,
+          "amount": 100000
+        },
+        {
+          "memberId": 6,
+          "amount": 100000
+        },
+        {
+          "memberId": 7,
+          "amount": 100000
+        },
+        {
+          "memberId": 8,
+          "amount": 100000
+        },
+        {
+          "memberId": 9,
+          "amount": 100000
+        },
+        {
+          "memberId": 10,
+          "amount": 100000
+        }
+      ],
+      "note": "Ríu rít",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 10,
+      "createdAt": "2026-11-14T05:23:00.326Z"
+    },
+    {
+      "id": 1794622830962,
+      "amount": 460000,
+      "payerId": 7,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 51111
+        },
+        {
+          "memberId": 1,
+          "amount": 51111
+        },
+        {
+          "memberId": 3,
+          "amount": 51111
+        },
+        {
+          "memberId": 4,
+          "amount": 51111
+        },
+        {
+          "memberId": 6,
+          "amount": 51111
+        },
+        {
+          "memberId": 7,
+          "amount": 51111
+        },
+        {
+          "memberId": 8,
+          "amount": 51111
+        },
+        {
+          "memberId": 9,
+          "amount": 51111
+        },
+        {
+          "memberId": 10,
+          "amount": 51112
+        }
+      ],
+      "note": "Bánh căn",
+      "category": "food",
+      "date": "2026-11-14",
+      "createdBy": 8,
+      "createdAt": "2026-11-14T02:20:30.962Z"
+    },
+    {
+      "id": 1794614965149,
+      "amount": 3500000,
+      "payerId": 9,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 388889
+        },
+        {
+          "memberId": 1,
+          "amount": 388889
+        },
+        {
+          "memberId": 3,
+          "amount": 388889
+        },
+        {
+          "memberId": 4,
+          "amount": 388889
+        },
+        {
+          "memberId": 6,
+          "amount": 388889
+        },
+        {
+          "memberId": 7,
+          "amount": 388889
+        },
+        {
+          "memberId": 8,
+          "amount": 388889
+        },
+        {
+          "memberId": 9,
+          "amount": 388889
+        },
+        {
+          "memberId": 10,
+          "amount": 388888
+        }
+      ],
+      "note": "Tiền nhà còn lại",
+      "category": "other",
+      "date": "2026-11-14",
+      "createdBy": 9,
+      "createdAt": "2026-11-14T00:09:25.149Z"
+    },
+    {
+      "id": 1794614929937,
+      "amount": 480000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 60000
+        },
+        {
+          "memberId": 1,
+          "amount": 60000
+        },
+        {
+          "memberId": 3,
+          "amount": 60000
+        },
+        {
+          "memberId": 4,
+          "amount": 60000
+        },
+        {
+          "memberId": 6,
+          "amount": 60000
+        },
+        {
+          "memberId": 7,
+          "amount": 60000
+        },
+        {
+          "memberId": 8,
+          "amount": 60000
+        },
+        {
+          "memberId": 9,
+          "amount": 60000
+        }
+      ],
+      "note": "Tiền xe còn lại",
+      "category": "go",
+      "date": "2026-11-14",
+      "createdBy": 1,
+      "createdAt": "2026-11-14T00:08:49.937Z"
+    },
+    {
+      "id": 1794607405575,
+      "amount": 140000,
+      "payerId": 1,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 35000
+        },
+        {
+          "memberId": 4,
+          "amount": 35000
+        },
+        {
+          "memberId": 8,
+          "amount": 35000
+        },
+        {
+          "memberId": 9,
+          "amount": 35000
+        }
+      ],
+      "note": "Cf 24/7 chợ ĐL",
+      "category": "food",
+      "date": "2026-11-13",
+      "createdBy": 1,
+      "createdAt": "2026-11-13T22:03:25.575Z"
+    },
+    {
+      "id": 1794114939836,
+      "amount": 480000,
+      "payerId": 4,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 60000
+        },
+        {
+          "memberId": 1,
+          "amount": 60000
+        },
+        {
+          "memberId": 3,
+          "amount": 60000
+        },
+        {
+          "memberId": 4,
+          "amount": 60000
+        },
+        {
+          "memberId": 6,
+          "amount": 60000
+        },
+        {
+          "memberId": 7,
+          "amount": 60000
+        },
+        {
+          "memberId": 8,
+          "amount": 60000
+        },
+        {
+          "memberId": 9,
+          "amount": 60000
+        }
+      ],
+      "note": "Cọc thuê xe",
+      "category": "go",
+      "date": "2026-11-08",
+      "createdBy": 9,
+      "createdAt": "2026-11-08T05:15:39.836Z"
+    },
+    {
+      "id": 1792502030561,
+      "amount": 500000,
+      "payerId": 9,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 55556
+        },
+        {
+          "memberId": 1,
+          "amount": 55556
+        },
+        {
+          "memberId": 3,
+          "amount": 55556
+        },
+        {
+          "memberId": 4,
+          "amount": 55556
+        },
+        {
+          "memberId": 6,
+          "amount": 55556
+        },
+        {
+          "memberId": 7,
+          "amount": 55556
+        },
+        {
+          "memberId": 8,
+          "amount": 55556
+        },
+        {
+          "memberId": 9,
+          "amount": 55556
+        },
+        {
+          "memberId": 10,
+          "amount": 55552
+        }
+      ],
+      "note": "Cọc phòng",
+      "category": "other",
+      "date": "2026-10-20",
+      "createdBy": 9,
+      "createdAt": "2026-10-20T13:13:50.561Z"
+    },
+    {
+      "id": 1792467613971,
+      "amount": 1000000,
+      "payerId": 7,
+      "splits": [
+        {
+          "memberId": 5,
+          "amount": 111111
+        },
+        {
+          "memberId": 1,
+          "amount": 111111
+        },
+        {
+          "memberId": 3,
+          "amount": 111111
+        },
+        {
+          "memberId": 4,
+          "amount": 111111
+        },
+        {
+          "memberId": 6,
+          "amount": 111111
+        },
+        {
+          "memberId": 7,
+          "amount": 111111
+        },
+        {
+          "memberId": 8,
+          "amount": 111111
+        },
+        {
+          "memberId": 9,
+          "amount": 111111
+        },
+        {
+          "memberId": 10,
+          "amount": 111112
+        }
+      ],
+      "note": "Cọc phòng",
+      "category": "other",
+      "date": "2026-10-19",
+      "createdBy": 7,
+      "createdAt": "2026-10-20T03:40:13.971Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1794827207234,
+      "memberId": 4,
+      "amount": 1186079,
+      "type": "receive",
+      "note": "",
+      "createdAt": "2026-11-16T11:06:47.234Z"
+    },
+    {
+      "id": 1794826250599,
+      "memberId": 10,
+      "amount": 128224,
+      "type": "receive",
+      "note": "",
+      "createdAt": "2026-11-16T10:50:50.599Z"
+    },
+    {
+      "id": 1794826230582,
+      "memberId": 9,
+      "amount": 2262080,
+      "type": "receive",
+      "note": "",
+      "createdAt": "2026-11-16T10:50:30.582Z"
+    },
+    {
+      "id": 1794822573765,
+      "memberId": 8,
+      "amount": 324921,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-11-16T09:49:33.765Z"
+    },
+    {
+      "id": 1794822569000,
+      "memberId": 1,
+      "amount": 383921,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-11-16T09:49:29.000Z"
+    },
+    {
+      "id": 1794804259266,
+      "memberId": 3,
+      "amount": 1549778,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-11-16T04:44:19.266Z"
+    },
+    {
+      "id": 1794804181340,
+      "memberId": 6,
+      "amount": 1725921,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-11-16T04:43:01.340Z"
+    },
+    {
+      "id": 1794804061167,
+      "memberId": 5,
+      "amount": 1590921,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-11-16T04:41:01.167Z"
+    }
+  ],
+  "treasurerAccount": "Sacombank - 064307842412",
+  "treasurerBankBin": "970407",
+  "treasurerAccountNo": "20032412",
+  "treasurerAccountName": "Le Huu Nghi",
+  "qrCache": {},
+  "nextMemberId": 11,
+  "savedAt": "2026-11-16T11:06:47.234Z"
+}
