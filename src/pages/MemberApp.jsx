@@ -154,7 +154,7 @@ export default function MemberApp() {
             <div className="flex h-12 w-12 -rotate-6 items-center justify-center rounded-2xl bg-brand font-display text-[28px] font-extrabold text-white shadow-[0_5px_0_rgba(30,27,58,.2)]">
               {groupMark}
             </div>
-            <span className="font-display text-[30px] font-extrabold tracking-tight">{groupName}</span>
+            <span className="max-w-[420px] font-display text-[30px] font-extrabold leading-tight tracking-tight">{groupName}</span>
           </div>
 
           <div className="flex min-w-0 flex-1 items-center gap-3 md:hidden">

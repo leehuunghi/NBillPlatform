@@ -65,7 +65,13 @@ const drawSummary = (ctx, s) => {
   ctx.fillText(t('summary.kicker'), 72, 120);
 
   ctx.fillStyle = C.ink;
-  ctx.font = `800 96px ${DISPLAY}`;
+  // Tên nhóm dài thì thu nhỏ chữ (96px -> 52px) trước khi phải cắt "…".
+  let titleSize = 96;
+  ctx.font = `800 ${titleSize}px ${DISPLAY}`;
+  while (titleSize > 52 && ctx.measureText(groupName).width > W - 144) {
+    titleSize -= 4;
+    ctx.font = `800 ${titleSize}px ${DISPLAY}`;
+  }
   ctx.fillText(fitText(ctx, groupName, W - 144), 72, 220);
 
   const range =
