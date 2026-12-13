@@ -45,6 +45,11 @@
       "id": 10,
       "name": "Trâm Anh",
       "avatar": "https://s160-26-ava-talk.zadn.vn/86/7d898a74f69abd41aab9f478b3a074d7.jpg?key=9uhXRkkSHlAreSOJYLlvCA&time=1797144112"
+    },
+    {
+      "id": 11,
+      "name": "Đạt",
+      "isTreasurer": false
     }
   ],
   "expenses": [
@@ -1328,6 +1333,6 @@
   "treasurerAccountNo": "20032412",
   "treasurerAccountName": "Le Huu Nghi",
   "qrCache": {},
-  "nextMemberId": 11,
+  "nextMemberId": 12,
   "savedAt": "2026-11-16T11:06:47.234Z"
 }
