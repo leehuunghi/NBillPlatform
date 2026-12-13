@@ -59,6 +59,50 @@
   ],
   "expenses": [
     {
+      "id": 1797175884790,
+      "amount": 1730000,
+      "payerId": 9,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 216250
+        },
+        {
+          "memberId": 4,
+          "amount": 216250
+        },
+        {
+          "memberId": 6,
+          "amount": 216250
+        },
+        {
+          "memberId": 7,
+          "amount": 216250
+        },
+        {
+          "memberId": 8,
+          "amount": 216250
+        },
+        {
+          "memberId": 9,
+          "amount": 216250
+        },
+        {
+          "memberId": 11,
+          "amount": 216250
+        },
+        {
+          "memberId": 12,
+          "amount": 216250
+        }
+      ],
+      "note": "bia nhà đậu",
+      "category": "food",
+      "date": "2026-12-12",
+      "createdBy": 9,
+      "createdAt": "2026-12-13T15:31:24.790Z"
+    },
+    {
       "id": 1797175812942,
       "amount": 2123294,
       "payerId": 7,
@@ -1379,5 +1423,5 @@
   "treasurerAccountName": "Le Huu Nghi",
   "qrCache": {},
   "nextMemberId": 13,
-  "savedAt": "2026-12-13T15:30:12.942Z"
+  "savedAt": "2026-12-13T15:31:24.790Z"
 }
