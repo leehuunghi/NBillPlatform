@@ -50,6 +50,11 @@
       "id": 11,
       "name": "Đạt",
       "isTreasurer": false
+    },
+    {
+      "id": 12,
+      "name": "Ngọc Vi",
+      "isTreasurer": false
     }
   ],
   "expenses": [
@@ -1333,6 +1338,6 @@
   "treasurerAccountNo": "20032412",
   "treasurerAccountName": "Le Huu Nghi",
   "qrCache": {},
-  "nextMemberId": 12,
+  "nextMemberId": 13,
   "savedAt": "2026-11-16T11:06:47.234Z"
 }
