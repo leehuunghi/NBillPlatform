@@ -59,6 +59,46 @@
   ],
   "expenses": [
     {
+      "id": 1797175812942,
+      "amount": 2123294,
+      "payerId": 7,
+      "splits": [
+        {
+          "memberId": 1,
+          "amount": 303328
+        },
+        {
+          "memberId": 4,
+          "amount": 303328
+        },
+        {
+          "memberId": 6,
+          "amount": 303328
+        },
+        {
+          "memberId": 7,
+          "amount": 303328
+        },
+        {
+          "memberId": 8,
+          "amount": 303328
+        },
+        {
+          "memberId": 9,
+          "amount": 303328
+        },
+        {
+          "memberId": 11,
+          "amount": 303326
+        }
+      ],
+      "note": "kara",
+      "category": "food",
+      "date": "2026-12-13",
+      "createdBy": 7,
+      "createdAt": "2026-12-13T15:30:12.942Z"
+    },
+    {
       "id": 1794802515416,
       "amount": 64000,
       "payerId": 8,
@@ -1339,5 +1379,5 @@
   "treasurerAccountName": "Le Huu Nghi",
   "qrCache": {},
   "nextMemberId": 13,
-  "savedAt": "2026-11-16T11:06:47.234Z"
+  "savedAt": "2026-12-13T15:30:12.942Z"
 }
