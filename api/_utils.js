@@ -152,6 +152,12 @@ export const createJsonStore = ({ localRelativePath, githubRelativePath, default
       }
     }
 
+    // Trên Vercel không đọc file đóng gói kèm code: file đó là dữ liệu của
+    // nhóm khác (chuyến cũ), không được lộ sang bản deploy của nhóm mới.
+    if (isVercelRuntime()) {
+      return defaultData;
+    }
+
     try {
       const raw = await fs.readFile(localPath, 'utf-8');
       return JSON.parse(raw);
