@@ -51,6 +51,7 @@ dữ liệu không lẫn vào nhánh code.
 
 | Biến | Ví dụ | Ghi chú |
 | --- | --- | --- |
+| `GROUP_PIN` | `hoi-da-lat-7f3k9q` | Link bí mật: nhóm vào bằng `https://<domain>/<GROUP_PIN>`, admin ở `/<GROUP_PIN>/superadmin`. Không đặt thì mở như cũ |
 | `GROUP_SLUG` | `hoi-da-lat` | Server đọc/ghi nhánh `data/hoi-da-lat` (hoặc đặt thẳng `GITHUB_REPO_BRANCH`) |
 | `VITE_GROUP_NAME` | `Hội Đà Lạt` | Tên trên header và ảnh tổng kết |
 | `VITE_APP_TITLE` | `Hội Đà Lạt - Chia tiền` | Tùy chọn, mặc định `<tên nhóm> - Chia tiền nhóm` |
@@ -58,7 +59,10 @@ dữ liệu không lẫn vào nhánh code.
 | `GITHUB_TOKEN`, `GITHUB_REPO_OWNER`, `GITHUB_REPO_NAME` | | Như bản cũ |
 | `VIETQR_CLIENT_ID`, `VIETQR_API_KEY` | | Dùng lại key VietQR hiện có |
 
-Biến `VITE_*` được nhúng lúc build: đổi xong phải redeploy.
+Biến `VITE_*` được nhúng lúc build: đổi xong phải redeploy. `GROUP_PIN` chỉ nằm ở server:
+API dữ liệu trả 401 nếu thiếu/sai PIN, nên vào thẳng domain sẽ thấy báo link không đúng.
+Đây là "link bí mật", không phải đăng nhập: ai có link là vào được, và dữ liệu vẫn
+đọc được trên GitHub nếu repo còn public.
 
 Nút **Tổng kết** (✨ trên header) vẽ ảnh recap 1080x1350 từ dữ liệu của chính nhóm
 đó, có nút chia sẻ/tải PNG.

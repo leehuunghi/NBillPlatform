@@ -14,6 +14,7 @@ import { useToast } from '../hooks/useToast.js';
 import { formatShortDate, formatVND } from '../lib/format.js';
 import { newestFirst } from '../lib/data.js';
 import { t } from '../lib/i18n.js';
+import { groupHomePath } from '../lib/access.js';
 
 const EPS = 0.5;
 
@@ -32,7 +33,9 @@ export default function AdminPage() {
     return (
       <AppShell>
         <div className="flex min-h-screen flex-col items-center justify-center gap-4 font-bold text-ink-soft">
-          {error ? (
+          {error === 'denied' ? (
+            <p className="px-6 text-center">{t('common.accessDenied')}</p>
+          ) : error ? (
             <>
               <p>{t('common.loadError')}</p>
               <button type="button" onClick={refresh} className="chunk-btn h-12 bg-white px-6">
@@ -122,7 +125,7 @@ export default function AdminPage() {
         <motion.header initial={{ opacity: 0, y: -16 }} animate={{ opacity: 1, y: 0 }} className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <a
-              href="/"
+              href={groupHomePath()}
               aria-label={t('admin.backToApp')}
               className="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-chunk"
             >

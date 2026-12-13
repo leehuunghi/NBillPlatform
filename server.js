@@ -3,11 +3,14 @@ import express from 'express';
 import { dataStore, defaultData } from './api/_utils.js';
 import { applyDataMutation, DataActionError } from './api/_dataMutations.js';
 import avatarHandler from './api/avatar.js';
+import { requireGroupPin } from './api/_access.js';
 
 const app = express();
 const PORT = 5174;
 
 app.use(express.json({ limit: '1mb' }));
+// Khóa dữ liệu theo GROUP_PIN giống các handler trên Vercel (trừ proxy avatar).
+app.use('/api', (req, res, next) => (req.path === '/avatar' || requireGroupPin(req, res) ? next() : undefined));
 
 app.get('/api/load', async (_req, res) => {
   try {

@@ -1,7 +1,9 @@
 import 'dotenv/config';
 import { readJsonBody } from './_utils.js';
+import { requireGroupPin } from './_access.js';
 
 export default async function handler(req, res) {
+  if (!requireGroupPin(req, res)) return;
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ ok: false, error: 'Method not allowed' });

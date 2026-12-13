@@ -1,6 +1,8 @@
 import { readAppData } from './_utils.js';
+import { requireGroupPin } from './_access.js';
 
-export default async function handler(_req, res) {
+export default async function handler(req, res) {
+  if (!requireGroupPin(req, res)) return;
   try {
     const data = await readAppData();
     res.status(200).json(data);

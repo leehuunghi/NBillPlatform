@@ -147,3 +147,19 @@ test('buildGroupSummary: nhóm mới chưa có khoản chi', async () => {
   assert.equal(s.topPayer, null);
   assert.equal(s.biggestExpense, null);
 });
+
+test('isPinValid: không đặt GROUP_PIN thì mở, có thì phải khớp', async () => {
+  const { isPinValid } = await import('../api/_access.js');
+  assert.equal(isPinValid(undefined, ''), true);
+  assert.equal(isPinValid('abc', ''), true);
+  assert.equal(isPinValid('hoi-da-lat-7f3k', 'hoi-da-lat-7f3k'), true);
+  assert.equal(isPinValid('hoi-da-lat-7f3', 'hoi-da-lat-7f3k'), false);
+  assert.equal(isPinValid(undefined, 'hoi-da-lat-7f3k'), false);
+});
+
+test('resolveDataBranch: GITHUB_REPO_BRANCH > GROUP_SLUG > main', async () => {
+  const { resolveDataBranch } = await import('../api/_utils.js');
+  assert.equal(resolveDataBranch({ GITHUB_REPO_BRANCH: 'x', GROUP_SLUG: 'y' }), 'x');
+  assert.equal(resolveDataBranch({ GROUP_SLUG: 'hoi-da-lat' }), 'data/hoi-da-lat');
+  assert.equal(resolveDataBranch({}), 'main');
+});

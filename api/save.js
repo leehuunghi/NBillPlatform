@@ -1,6 +1,8 @@
 import { readJsonBody, writeAppData } from './_utils.js';
+import { requireGroupPin } from './_access.js';
 
 export default async function handler(req, res) {
+  if (!requireGroupPin(req, res)) return;
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ success: false, error: 'Method not allowed' });

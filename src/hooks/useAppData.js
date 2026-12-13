@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { loadData, runDataAction } from '../lib/api.js';
+import { AccessDeniedError, loadData, runDataAction } from '../lib/api.js';
 import { computeBalances, normalizeLoadedData } from '../lib/data.js';
 
 const REFRESH_MS = 30000;
@@ -18,8 +18,9 @@ export function useAppData({ route }) {
         setData(normalizeLoadedData(raw));
         setError(false);
       })
-      .catch(() => {
-        if (mounted.current) setError(true);
+      .catch(err => {
+        // 'denied': sai/thiếu link nhóm (GROUP_PIN), thử lại cũng vô ích.
+        if (mounted.current) setError(err instanceof AccessDeniedError ? 'denied' : true);
       });
   }, []);
 

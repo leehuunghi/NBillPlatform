@@ -45,7 +45,9 @@ export default function MemberApp() {
   if (!data) {
     return (
       <Centered>
-        {error ? (
+        {error === 'denied' ? (
+          <p>{t('common.accessDenied')}</p>
+        ) : error ? (
           <>
             <p>{t('common.loadError')}</p>
             <button type="button" onClick={refresh} className="chunk-btn h-12 bg-white px-6">

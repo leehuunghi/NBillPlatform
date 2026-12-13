@@ -15,7 +15,8 @@
     "loading": "Đang tải dữ liệu...",
     "loadError": "Không tải được dữ liệu. Kéo xuống để thử lại.",
     "retry": "Thử lại",
-    "saving": "Đang lưu..."
+    "saving": "Đang lưu...",
+    "accessDenied": "Link này không đúng. Hỏi lại cả nhóm link vào app nha 🔒"
   },
   "pick": {
     "title": "Bạn là ai",
