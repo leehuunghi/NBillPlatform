@@ -1353,6 +1353,14 @@
   ],
   "payments": [
     {
+      "id": 1797214988101,
+      "memberId": 8,
+      "amount": 519578,
+      "type": "pay",
+      "note": "",
+      "createdAt": "2026-12-14T02:23:08.101Z"
+    },
+    {
       "id": 1797213211563,
       "memberId": 1,
       "amount": 519578,
@@ -1469,14 +1477,7 @@
   "treasurerBankBin": "970407",
   "treasurerAccountNo": "20032412",
   "treasurerAccountName": "Le Huu Nghi",
-  "qrCache": {
-    "8": {
-      "checksum": 519578,
-      "payload": "00020101021238520010A000000727012200069704070108200324120208QRIBFTTA530370454065195785802VN62130809MINH NHAN630415ED",
-      "addInfo": "MINH NHAN",
-      "updatedAt": "2026-12-14T01:53:22.945Z"
-    }
-  },
+  "qrCache": {},
   "nextMemberId": 13,
-  "savedAt": "2026-12-14T01:53:31.563Z"
+  "savedAt": "2026-12-14T02:23:08.101Z"
 }
